@@ -3,97 +3,69 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TIC em Trilhas</title>
+    <title>Cursos da UFFS</title>
+    <link rel="icon" href="../img/uffs-sigla---logo-chama-verde-y2suv1.png" type="image/x-icon">
     <link href="./output.css" rel="stylesheet">
   </head>
+
   <body data-theme="uffs" class="poppins-regular bg-base-100 text-font">
     <!-- HEADER / NAVBAR -->
     <header class="w-full bg-base-100 shadow-sm">
       <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
-        <!-- LOGO -->
-        <a href="#" class="text-2xl poppins-extrabold text-brand-dark whitespace-nowrap">
-          TIC <span class="text-brand-accent">em Trilhas</span>
-        </a>
 
-        <!-- BARRA DE BUSQUEDA -->
-        <div class="flex flex-1 max-w-md">
-          <div class="search-field flex items-center w-full bg-base-200 rounded-full px-4 py-3">
-            <span class="text-gray-400 mr-3">🔍</span>
-           <input
-    id="buscaCursos"
-    type="search"
-    placeholder="Sobre o que você quer aprender?"
-    class="w-full bg-transparent outline-none text-sm text-gray-700 placeholder-gray-400"
-    autocomplete="off"
->
-          </div>
-        </div>
+            <img src="../img/logo_menu.png" alt="Logo UFFS" class="hidden md:block h-16">
 
-        <!-- MENU -->
-        <div class="hidden lg:flex items-center gap-7 text-dark poppins-medium">
-          <a href="#areas" class="hover:text-brand transition">Áreas</a>
-          <a href="#sobre" class="hover:text-brand transition">Sobre</a>
-          <a href="#duvidas" class="hover:text-brand transition">Dúvidas frequentes</a>
-        </div>
 
-  <!-- BOTÃO PORTAL DO ALUNO -->
-<a href="https://uffs.edu.br/uffs/home/area-do-aluno"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="bg-brand hover:bg-brand-dark text-white poppins-semibold px-5 py-3 rounded-full transition-all duration-300 whitespace-nowrap">
+            <div class="flex flex-1 max-w-md">
+                <div class="search-field flex items-center w-full bg-base-200 rounded-full px-4 py-3">
+                    <span class="text-gray-400 mr-3">🔍</span>
+                    <input type="search" placeholder="Sobre o que você quer aprender?"
+                        class="w-full border-0 bg-transparent text-sm text-dark placeholder-gray-400 outline-none">
+                </div>
+            </div>
 
-    Portal do Aluno →
+            <!-- MENU -->
+            <div class="hidden lg:flex items-center gap-7 text-dark poppins-medium">
+                <a href="#areas" class="hover:text-brand transition">Áreas</a>
+                <a href="#sobre" class="hover:text-brand transition">Sobre</a>
+          
+            </div>
 
-</a>
-      </nav>
+            <!-- BOTÃO PORTAL -->
+            <a href="https://www.uffs.edu.br/uffs/home/area-do-aluno" 
+                class="btn btn-primary poppins-bold px-5 py-5 rounded-full transition-all duration-300 ease-in-out">
+                Área do aluno
+            </a>
+        </nav>
     </header>
 
     <!-- CONTEUDO PRINCIPAL -->
     <main>
       <!-- HERO SECTION -->
-      <section class="bg-light py-20 px-6">
+      <section id="sobre" class="bg-light py-20 px-6">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <!-- TEXTO -->
           <div>
             <div class="mb-6">
-              <span class="inline-flex items-center gap-2 bg-brand-light text-brand px-4 py-2 rounded-md text-sm poppins-semibold">
-                <span>🎓</span>
-                Universidade Federal da Fronteira Sul | UFFS
-              </span>
             </div>
             <span class="text-brand poppins-semibold text-sm uppercase tracking-wider">
               Educação, Tecnologia e Inovação
             </span>
             <h1 class="text-4xl md:text-6xl poppins-bold text-font mt-4 leading-tight">
-              Trilhas em
-              <span class="text-brand">Tecnologia</span>
+              Cursos da UFFS
+              <span class="text-brand">para todos!</span>
             </h1>
             <p class="text-dark text-lg mt-6 leading-relaxed">
-              Explore novos conhecimentos, desenvolva habilidades e construa seu futuro através da
-              tecnologia. Aprenda no seu ritmo e descubra novas possibilidades.
+              Explore os cursos da UFFS abertos à comunidade e descubra novas oportunidades de aprendizado, conhecimento e desenvolvimento. Encontre cursos, participe e aproveite tudo o que a universidade tem a oferecer!
             </p>
-            <div class="mt-8">
-              <a
-                href="#trilhas"
-                class="btn btn-secondary poppins-semibold px-8 py-4 rounded-xl"
-              >
-                Começar a aprender →
-              </a>
-            </div>
           </div>
 
-          <!-- AREA VISUAL -->
-          <div class="flex justify-center">
-            <div class="bg-brand-light rounded-3xl p-12 w-full max-w-md text-center">
-              <span class="text-8xl">💻</span>
-              <h2 class="text-2xl poppins-bold text-brand-dark mt-6">Seu futuro começa aqui!</h2>
-            </div>
-          </div>
+          
         </div>
       </section>
 
       <!-- BANNER INSTITUCIONAL -->
-      <section class="bg-gradient-to-r from-brand-dark to-brand-accent py-12 px-6">
+      <section class="bg-linear-to-r from-brand-dark to-brand-accent py-12 px-6">
         <div class="max-w-7xl mx-auto text-center">
           <h2 class="text-2xl md:text-3xl poppins-bold text-white">
             Explore o conhecimento. Desenvolva competências. Transforme o futuro.
@@ -120,7 +92,8 @@
       </section>
 
       <!-- ÁREAS DO CONHECIMENTO -->
-      <section id="areas" class="bg-brand-light py-20 px-6">
+      
+    <section id="areas" class="bg-brand-light py-20 px-6">
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-12">
             <span class="text-brand-accent poppins-semibold uppercase tracking-wider text-sm">
@@ -130,313 +103,70 @@
               Áreas do Conhecimento
             </h2>
             <p class="text-dark mt-4 max-w-2xl mx-auto">
-              Conheça diferentes campos da tecnologia e explore oportunidades de aprendizagem e
-              desenvolvimento.
+              Explore diferentes áreas de aprendizado e descubra cursos oferecidos pela UFFS para ampliar seus conhecimentos e desenvolver novas habilidades.
             </p>
           </div>
 
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
             <!-- CARD 1 -->
+            <a href="Idiomas.html"> 
             <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
               <div class="card-body p-8">
-                <span class="text-4xl">🔗</span>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">Blockchain</h3>
+                <span class="text-4xl">🌎</span>
+                <h3 class="text-xl poppins-bold text-brand-dark mt-5">Idiomas</h3>
                 <p class="text-dark mt-3">
-                  Fundamentos, aplicações e tecnologias descentralizadas.
+                  Aproveite a oportunidade para desenvolver suas habilidades linguísticas, conhecer novas culturas e ampliar suas possibilidades!
                 </p>
               </div>
             </div>
+            </a>
 
             <!-- CARD 2 -->
-            <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
+
+            <!-- <div class="card bg-base-200 shadow-sm hover:shadow-lg transition">
               <div class="card-body p-8">
                 <span class="text-4xl">📊</span>
                 <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Ciência de Dados & Análises
+                  Tecnologia
                 </h3>
                 <p class="text-dark mt-3">
-                  Análise de dados, interpretação e apoio à tomada de decisões.
+                  Explore o mundo da tecnologia e da inovação.
                 </p>
               </div>
-            </div>
+            </div> -->
 
             <!-- CARD 3 -->
-            <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
+            
+            <!-- <div class="card bg-base-200 shadow-sm hover:shadow-lg transition">
               <div class="card-body p-8">
                 <span class="text-4xl">🎮</span>
                 <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Desenvolvimento de Games
+                  Educação
                 </h3>
                 <p class="text-dark mt-3">
-                  Conceitos, ferramentas e desenvolvimento de jogos digitais.
+                  Descubra oportunidades de aprendizado e formação.
                 </p>
               </div>
-            </div>
+            </div>  -->
 
-            <!-- CARD 4 -->
-            <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
-              <div class="card-body p-8">
-                <span class="text-4xl">📱</span>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Desenvolvimento Mobile
-                </h3>
-                <p class="text-dark mt-3">
-                  Tecnologias e práticas para criação de aplicações móveis.
-                </p>
-              </div>
-            </div>
-
-            <!-- CARD 5 -->
-            <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
-              <div class="card-body p-8">
-                <span class="text-4xl">🌐</span>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Desenvolvimento Web
-                </h3>
-                <p class="text-dark mt-3">
-                  Desenvolvimento de interfaces, sistemas e aplicações web.
-                </p>
-              </div>
-            </div>
-
-            <!-- CARD 6 -->
-            <div class="card bg-base-100 shadow-sm hover:shadow-lg transition">
-              <div class="card-body p-8">
-                <span class="text-4xl">🖥️</span>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">Infraestrutura de TI</h3>
-                <p class="text-dark mt-3">
-                  Redes, servidores, sistemas e infraestrutura tecnológica.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- CATÁLOGO DE CURSOS -->
-      <section
-        id="trilhas"
-        class="bg-gradient-to-br from-brand-light via-base-100 to-brand-soft py-20 px-6"
-      >
-        <div class="max-w-7xl mx-auto">
-          <div class="text-center max-w-3xl mx-auto mb-12">
-            <span class="badge badge-secondary badge-outline poppins-semibold">
-              Formação Acadêmica e Tecnológica
-            </span>
-            <h2 class="text-3xl md:text-4xl poppins-bold text-brand-dark mt-4">
-              Trilhas de Aprendizagem para Estudantes
-            </h2>
-            <div class="w-20 h-1 bg-brand-accent rounded-full mx-auto mt-5"></div>
-            <p class="text-dark mt-5">
-              Um espaço de aprendizagem voltado aos estudantes da UFFS, com conteúdos que
-              complementam a formação acadêmica, estimulam o pensamento crítico e desenvolvem
-              competências digitais.
-            </p>
-          </div>
-
-          <!-- TRILHAS DE FORMAÇÃO ACADÊMICA -->
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- CARD 1 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-brand-light text-brand">
-                    🤖
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">01</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">Inteligência Artificial</h3>
-                <p class="text-dark mt-3">
-                  Fundamentos da inteligência artificial, aplicações acadêmicas e uso responsável
-                  das ferramentas de IA.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-
-            <!-- CARD 2 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-brand-accent text-white">
-                    💻
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">02</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Programação e Desenvolvimento Web
-                </h3>
-                <p class="text-dark mt-3">
-                  Lógica de programação, desenvolvimento de páginas web e criação de soluções
-                  digitais.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-
-            <!-- CARD 3 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-brand-secondary text-white">
-                    📊
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">03</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">Ciência de Dados</h3>
-                <p class="text-dark mt-3">
-                  Análise, interpretação e visualização de dados aplicadas à pesquisa e ao
-                  conhecimento científico.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-
-            <!-- CARD 4 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-brand-soft text-brand-dark">
-                    📱
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">04</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Desenvolvimento de Aplicações
-                </h3>
-                <p class="text-dark mt-3">
-                  Conceitos e tecnologias para desenvolver aplicações e projetos digitais.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-
-            <!-- CARD 5 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-brand-dark text-white">
-                    🔐
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">05</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Segurança da Informação
-                </h3>
-                <p class="text-dark mt-3">
-                  Proteção de dados, privacidade, cidadania digital e segurança no ambiente
-                  acadêmico.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-
-            <!-- CARD 6 -->
-            <article class="card bg-base-100 border border-brand-light rounded-2xl shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-accent hover:shadow-lg">
-              <div class="card-body p-7">
-                <div class="flex items-center justify-between">
-                  <div class="w-14 h-14 rounded-xl flex items-center justify-center text-3xl bg-base-200 text-brand-accent">
-                    🎓
-                  </div>
-                  <span class="badge badge-primary badge-outline poppins-semibold">06</span>
-                </div>
-                <h3 class="text-xl poppins-bold text-brand-dark mt-5">
-                  Tecnologias Educacionais
-                </h3>
-                <p class="text-dark mt-3">
-                  Ferramentas digitais e metodologias inovadoras para apoiar o ensino, a pesquisa e
-                  a aprendizagem.
-                </p>
-                <a href="#sobre" class="link link-hover text-brand poppins-semibold mt-5">
-                  Conhecer a trilha →
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-        <!-- SOBRE O PROJETO -->
-      <section id="sobre" class="bg-gradient-to-br from-brand-dark to-brand-accent py-20 px-6">
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <!-- TEXTO INSTITUCIONAL -->
-          <div>
-            <span class="badge badge-secondary rounded-full px-4 poppins-semibold">Conheça nossa proposta</span>
-            <h2 class="text-3xl md:text-4xl poppins-bold text-white mt-5">Sobre o Projeto</h2>
-            <div class="w-20 h-1 bg-brand-soft rounded-full mt-5"></div>
-
-            <p class="text-white/90 mt-6 leading-relaxed">
-              O TIC em Trilhas é uma proposta de ambiente digital de aprendizagem voltada aos
-              estudantes universitários, com foco nas Tecnologias da Informação e Comunicação.
-            </p>
-
-            <p class="text-white/90 mt-4 leading-relaxed">
-              O projeto busca reunir conteúdos, trilhas de aprendizagem e recursos educacionais que
-              contribuam para a formação acadêmica, o desenvolvimento de competências digitais e a
-              construção do conhecimento.
-            </p>
-
-            <p class="text-white/90 mt-4 leading-relaxed">
-              A iniciativa está direcionada à comunidade estudantil da Universidade Federal da
-              Fronteira Sul (UFFS), incentivando a aprendizagem contínua, a criatividade e a
-              inovação.
-            </p>
-          </div>
-
-          <!-- DESTAQUE VISUAL -->
-          <div class="flex justify-center">
-            <div class="card bg-base-100 w-full max-w-md rounded-3xl shadow-xl">
-              <div class="card-body items-center p-10 text-center">
-                <div class="w-24 h-24 flex items-center justify-center rounded-3xl bg-brand-light text-5xl shadow-sm">
-                  🎓
-                </div>
-
-                <span class="badge badge-primary rounded-full px-4 poppins-semibold mt-2">
-                  UFFS · Aprendizagem
-                </span>
-
-                <h3 class="text-2xl poppins-bold text-brand-dark mt-3">
-                  Aprender, explorar e evoluir
-                </h3>
-
-                <p class="text-dark mt-3 leading-relaxed">
-                  A tecnologia como ferramenta de aprendizagem, conhecimento e transformação
-                  acadêmica.
-                </p>
-
-                <div class="mt-5 flex justify-center gap-3 flex-wrap">
-                  <span class="badge badge-primary rounded-full px-4">Educação</span>
-                  <span class="badge badge-secondary rounded-full px-4">Tecnologia</span>
-                  <span class="badge badge-accent rounded-full px-4">Inovação</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
     <!-- FOOTER INSTITUCIONAL -->
-    <footer class="bg-brand-dark text-white py-8 px-6">
+    <footer class="bg-brand-medium text-white py-8 px-6">
       <div class="max-w-7xl mx-auto text-center">
-        <h3 class="text-xl poppins-bold mb-2">TIC em Trilhas</h3>
+        <h3 class="text-xl poppins-bold mb-2">Cursos da Universidade Federal da Fronteira Sul</h3>
         <p class="text-brand-soft text-sm">
-          Projeto acadêmico desenvolvido por estudante da Universidade Federal da Fronteira Sul –
+          Projeto acadêmico desenvolvido por estudantes da Universidade Federal da Fronteira Sul –
           UFFS.
         </p>
         <p class="text-brand-soft text-sm mt-2">Campus Chapecó – Santa Catarina</p>
         <p class="text-xs text-gray-300 mt-5">
-          © 2026 TIC em Trilhas. Todos os direitos reservados.
+          © 2026 Universidade Federal da Fronteira Sul. Todos os direitos reservados.
         </p>
       </div>
     </footer>
   </body>
 </html>
+
+
